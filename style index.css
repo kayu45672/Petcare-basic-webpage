@@ -1,0 +1,26 @@
+nav button {
+    background-color: #46a449; 
+    border: none; 
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: right 20px;}
+    body {
+    background-color: #FFF0E6;
+    font-family: Arial, sans-serif;
+    color: #493B35;
+}
+h1{
+    color: #320d97;
+    margin-top: -60px;
+    margin-bottom: 20px;
+}
+button {
+    background-color: #E58B65;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;}
+    
